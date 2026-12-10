@@ -189,7 +189,7 @@ function renderCircle() {
         : h('div', { class: 'cell-sub warn', title: l.reason }, 'No data'))),
     ...statMetrics().map((s) => h('div', { class: 'cell' },
       ring(null, null, s.available ? s.value : '—'),
-      h('div', { class: 'cell-label' }, s.group === 'total' ? 'Total' : s.short),
+      h('div', { class: 'cell-label' }, s.group === 'total' ? 'Total tokens' : s.short),
       h('div', { class: 'cell-sub' }, s.group === 'total' ? 'local history' : 'today'))),
   ];
   const grid = h('div', { class: 'grid' }, items);
@@ -216,7 +216,7 @@ function renderHorizontal() {
         ? (l.resetShort ? h('div', { class: 'h-sub' + (l.stale ? ' warn' : '') }, l.resetShort) : null)
         : h('div', { class: 'h-sub warn', title: l.reason }, 'No data'))),
     ...statMetrics().map((s) => h('div', { class: 'h-item stat-item' },
-      h('span', { class: 'h-label' }, s.group === 'total' ? 'Total' : s.short),
+      h('span', { class: 'h-label' }, s.group === 'total' ? 'Total tokens' : s.short + ' today'),
       h('span', { class: 'h-value' }, s.available ? s.value : '—'),
       h('span', { class: 'h-sub' }, s.group === 'total' ? 'Local history' : 'On this device'))),
   ];
