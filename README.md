@@ -13,6 +13,17 @@ Built with Electron, plain HTML/CSS/JavaScript and Node.js. No frameworks and no
 - Tray icon, always-on-top, optional Start with Windows
 - Missing data is shown as "—" with the reason, never as 0%
 
+## Screenshots
+
+**Horizontal layout:** a slim bar with every metric in one row.
+
+![ClauMeter horizontal layout showing 5-hour and weekly usage, today's messages and tokens, and total tokens](screenshots/horizontal-layout.png)
+
+| Box layout | Circle layout | Settings |
+|:---:|:---:|:---:|
+| ![ClauMeter box layout with plan badge, usage bars, today's activity and all-time tokens](screenshots/box-layout.png) | ![ClauMeter circle layout with ring gauges for plan usage, messages and tokens](screenshots/circle-layout.png) | ![ClauMeter settings window with accent colours, layout picker, metric toggles and window options](screenshots/settings.png) |
+| Full card with your plan badge, usage bars and reset times, today's activity and all-time tokens | Compact ring gauges for plan usage, messages and tokens | Pick an accent colour and layout, choose which metrics to show, and set window options |
+
 ## Requirements
 
 - Windows 10/11
