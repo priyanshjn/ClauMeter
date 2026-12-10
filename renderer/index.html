@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'">
+  <title>ClauMeter</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Widget content is built by renderer.js for the selected layout. -->
+  <main class="panel" id="panel"></main>
+
+  <!-- Resize handles (edges and corners). -->
+  <div class="rz n" data-dir="n"></div><div class="rz s" data-dir="s"></div>
+  <div class="rz e" data-dir="e"></div><div class="rz w" data-dir="w"></div>
+  <div class="rz ne" data-dir="ne"></div><div class="rz nw" data-dir="nw"></div>
+  <div class="rz se" data-dir="se"></div><div class="rz sw" data-dir="sw"></div>
+
+  <script src="common.js"></script>
+  <script src="renderer.js"></script>
+</body>
+</html>

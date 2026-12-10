@@ -1,0 +1,29 @@
+node_modules/
+dist/
+dist-new/
+dist-previous/
+
+# local / secrets - never publish
+.env
+.env.*
+.claude/
+*.log
+*.audit-backup
+*.pem
+*.key
+.npmrc
+
+# local app data (normally in ~/.claumeter, never in the repo)
+.claumeter/
+limits.json
+
+# build output
+out/
+*.blockmap
+
+# OS / editor clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/

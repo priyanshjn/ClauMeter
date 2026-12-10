@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'">
+  <title>ClauMeter Settings</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+  <main class="panel settings" id="panel">
+    <header class="row s-header">
+      <h1>ClauMeter Settings</h1>
+      <button class="icon-btn" id="close" title="Close">
+        <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </header>
+
+    <section class="s-section">
+      <h2>Accent color</h2>
+      <div class="swatches" id="swatches"></div>
+    </section>
+
+    <section class="s-section">
+      <h2>Layout</h2>
+      <div class="segmented" id="layouts">
+        <button data-layout="box"><span class="shape shape-box"></span>Box</button>
+        <button data-layout="circle"><span class="shape shape-circle"></span>Circle</button>
+        <button data-layout="horizontal"><span class="shape shape-h"></span>Horizontal</button>
+      </div>
+    </section>
+
+    <section class="s-section">
+      <h2>Show on widget</h2>
+      <div id="toggles"></div>
+    </section>
+
+    <section class="s-section">
+      <h2>Window</h2>
+      <div id="window-toggles"></div>
+      <div class="row s-row">
+        <span>Widget size <span class="hint" id="size-hint"></span></span>
+        <button class="small-btn" id="reset-size">Reset</button>
+      </div>
+    </section>
+  </main>
+  <script src="common.js"></script>
+  <script src="settings.js"></script>
+</body>
+</html>
